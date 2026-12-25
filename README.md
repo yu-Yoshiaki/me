@@ -74,6 +74,17 @@ Terraform | Docker | CI/CD | cron
 - Next.js + WordPress のヘッドレスCMS統合設計・フォーム連携
 - PageSpeed Insights 等を用いたWebサイトの表示速度・SEO改善
 
+## 技術検証・本番相当アーキテクチャ構築
+
+現役SREのメンターから設計・運用レビューを受けながら、実務の本番環境を想定したAWSアーキテクチャの設計・Terraform化・CI/CD構築に取り組んでいます。
+
+![Slack分析ツール AWS構成図](image/cp-archtech.png)
+
+- Organizationsマルチアカウント運用、ECSオートスケーリング、SQS非同期処理、CloudFront多段構成など
+- Terraform によるIaC化、GitHub Actions + ecspresso によるCI/CD
+
+構成の詳細・設計判断は [技術検証・本番相当アーキテクチャ構築（詳細）](study/README.md) を参照してください。
+
 ## 主な業務経歴
 
 ### SOX対応案件におけるインフラ構築・IaC化・SRE運用【AWS/Terraform/Datadog/CI-CD】(2025年〜現在 ※期間・詳細を追記)
