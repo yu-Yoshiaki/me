@@ -43,9 +43,9 @@ MySQL | Cloud Firestore
 
 EC2 | RDS | S3 | （※SOX対応案件で利用したサービスをここへ追記）
 
-#### GCP / Firebase
+#### Firebase
 
-GCP | Firebase (Authentication / Firestore / Storage)
+Firebase (Authentication / Firestore / Storage)
 
 ### SaaS/PaaS・API連携
 
@@ -57,16 +57,15 @@ Codex | Cursor | Claude Code
 
 ### その他
 
-Terraform | Kubernetes | Docker | CI/CD | cron
+Terraform | Docker | CI/CD | cron
 
 ## バリューを発揮しやすい業務
 
-- AWS / GCP クラウドインフラの設計・構築・設定変更
+- AWS クラウドインフラの設計・構築・設定変更
 - Terraform によるインフラのコード化（IaC）
 - CI/CD パイプラインの整備とデプロイ自動化
 - ログ・アラート基盤の構築（Datadog / Slack通知連携）
 - SRE 運用改善およびクラウドコスト削減
-- Kubernetes 運用・データ基盤構築
 - 要件定義〜保守運用まで一貫した社内DX・業務自動化システム構築
 - Playwright / Puppeteer / cron を用いた定期業務・スクレイピング自動化
 - Google Apps Script / Google Sheets API を用いたスプレッドシート業務のシステム化
@@ -85,7 +84,7 @@ Terraform | Kubernetes | Docker | CI/CD | cron
 - CI/CDパイプラインの整備・運用改善
 - DatadogやSlack通知を用いたログ・アラート基盤の構築
 - クラウドコストの最適化・削減
-- （※Kubernetes / GCP / データ基盤構築など、公開可能な具体項目をここへ追記）
+- （※その他の公開可能な具体項目をここへ追記）
 
 【発揮したバリュー】（※監査対応の完遂、運用負荷やコストの削減など、実際の成果をここへ追記）
 
